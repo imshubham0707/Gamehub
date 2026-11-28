@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameHub | Gaming Community</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="topbar">
+        <a class="brand" href="#">
+            <span class="brand-icon">G</span> GameHub
+        </a>
+
+        <nav>
+            <a class="active" href="#feed">Community</a>
+            <a href="#discover">Discover</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <button class="profile-btn" id="profileBtn">
+            👤 My Activity
+        </button>
+    </header>
+
+    <main class="layout">
+
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+
+            <div class="welcome-card">
+                <div class="avatar big">🎮</div>
+                <h2>Welcome, Gamer!</h2>
+                <p>Your squad, your stories, your space.</p>
+            </div>
+
+            <h3>Explore</h3>
+
+            <a class="side-link selected" href="#feed">
+                🏠 Community Feed
+            </a>
+
+            <a class="side-link" href="#discover">
+                🔥 Trending Posts
+            </a>
+
+            <a class="side-link" href="#create">
+                ✍️ Create a Post
+            </a>
+
+            <div class="side-note">
+                <strong>LEVEL UP TOGETHER</strong>
+                <p>Share tips, find teammates and celebrate every win.</p>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <section class="content" id="feed">
+
+            <!-- Hero Section -->
+            <section class="hero">
+                <div>
+                    <span class="eyebrow">THE GAMER COMMUNITY</span>
+
+                    <h1>
+                        Find your people.
+                        <br>
+                        <span>Play your way.</span>
+                    </h1>
+
+                    <p>
+                        Talk games, share your best moments
+                        and learn from players around the world.
+                    </p>
+
+                    <a class="primary-btn" href="#create">
+                        + Create a post
+                    </a>
+                </div>
+
+                <div class="hero-art">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="controller">🎮</div>
+                    <span class="spark s1">✦</span>
+                    <span class="spark s2">✧</span>
+                </div>
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div>
+                    <strong id="postCount">0</strong>
+                    <span>Community posts</span>
+                </div>
+
+                <div>
+                    <strong>24/7</strong>
+                    <span>Gamer conversations</span>
+                </div>
+
+                <div>
+                    <strong>∞</strong>
+                    <span>Ways to play</span>
+                </div>
+
+            </section>
+
+            <!-- Create Post -->
+            <section class="create-card" id="create">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">YOUR VOICE MATTERS</span>
+                        <h2>Share with the community</h2>
+                    </div>
+
+                    <span class="post-icon">✎</span>
+                </div>
+
+                <form id="postForm">
+
+                    <input
+                        id="postTitle"
+                        type="text"
+                        maxlength="80"
+                        placeholder="Give your post a title..."
+                        required
+                    >
+
+                    <textarea
+                        id="postBody"
+                        rows="3"
+                        maxlength="500"
+                        placeholder="What's happening in your gaming world?"
+                        required
+                    ></textarea>
+
+                    <div class="form-bottom">
+
+                        <select id="postCategory">
+                            <option>General</option>
+                            <option>攻略 & Tips</option>
+                            <option>Looking for Team</option>
+                            <option>News & Updates</option>
+                            <option>Clips & Highlights</option>
+                        </select>
+
+                        <button class="primary-btn" type="submit">
+                            Publish post ↗
+                        </button>
+
+                    </div>
+                </form>
+            </section>
+
+            <!-- Community Feed -->
+            <section class="feed-section" id="discover">
+
+                <div class="section-heading feed-heading">
+                    <div>
+                        <span class="eyebrow">WHAT'S HAPPENING</span>
+                        <h2>Community Feed</h2>
+                    </div>
+
+                    <input
+                        id="searchInput"
+                        class="search"
+                        type="search"
+                        placeholder="Search posts..."
+                    >
+                </div>
+
+                <!-- Category Filters -->
+                <div class="filters" id="filters">
+
+                    <button class="filter active" data-filter="All">
+                        All posts
+                    </button>
+
+                    <button class="filter" data-filter="General">
+                        General
+                    </button>
+
+                    <button class="filter" data-filter="攻略 & Tips">
+                        Tips
+                    </button>
+
+                    <button class="filter" data-filter="Looking for Team">
+                        Find a team
+                    </button>
+
+                    <button class="filter" data-filter="News & Updates">
+                        News
+                    </button>
+
+                    <button class="filter" data-filter="Clips & Highlights">
+                        Highlights
+                    </button>
+
+                </div>
+
+                <div id="postsContainer" class="posts"></div>
+
+                <p id="emptyMessage" class="empty hidden">
+                    No posts found. Try another search or create the first post!
+                </p>
+
+            </section>
+
+        </section>
+
+        <!-- Right Sidebar -->
+        <aside class="rightbar">
+
+            <div class="right-card">
+                <span class="eyebrow">POPULAR THIS WEEK</span>
+                <h3>Trending Topics</h3>
+
+                <div class="trend">
+                    <span>#</span>
+                    <div>
+                        <b>Gaming setups</b>
+                        <small>Community discussion</small>
+                    </div>
+                </div>
+
+                <div class="trend">
+                    <span>#</span>
+                    <div>
+                        <b>Squad up</b>
+                        <small>Find your next teammate</small>
+                    </div>
+                </div>
+
+                <div class="trend">
+                    <span>#</span>
+                    <div>
+                        <b>New releases</b>
+                        <small>Latest game talk</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Community Guidelines -->
+            <div class="right-card guidelines" id="about">
+
+                <span class="eyebrow">GOOD VIBES ONLY</span>
+                <h3>Community Rules</h3>
+
+                <p>🤝 Be respectful to every player.</p>
+                <p>💡 Share helpful and original content.</p>
+                <p>🛡️ Keep personal information private.</p>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 GameHub Community
+            </p>
+
+        </aside>
+
+    </main>
+
+    <!-- My Activity Modal -->
+    <div
+        class="modal hidden"
+        id="activityModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="activityTitle"
+    >
+
+        <div class="modal-box">
+
+            <button class="close-btn" id="closeModal">
+                ×
+            </button>
+
+            <span class="eyebrow">YOUR SPACE</span>
+
+            <h2 id="activityTitle">My Activity</h2>
+
+            <p id="activitySummary">
+                Your posts and likes will appear here.
+            </p>
+
+            <div id="myPosts"></div>
+
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="toast" id="toast"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
